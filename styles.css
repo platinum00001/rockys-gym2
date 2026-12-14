@@ -565,3 +565,213 @@ video#scan-video { width: 100%; border-radius: 12px; background: #000; max-heigh
   body { background: white; }
   .pass-sheet { border-color: black; }
 }
+
+/* ==========================================================================
+   v2 theme: white / off-white background, black text, red accents,
+   matching the round Rocky's Gym badge. Anton + Oswald display type.
+   ========================================================================== */
+:root {
+  --rg-red: #c8102e;
+  --rg-red-dark: #9e0b23;
+  --rg-black: #111111;
+  --rg-white: #ffffff;
+  --rg-off: #f6f3ee;
+  --rg-line: #e3ddd3;
+  --charcoal: #111111;
+  --charcoal-2: #1c1c1c;
+  --navy: #111111;
+  --navy-2: #2a2a2a;
+  --gold: #c8102e;
+  --gold-2: #c8102e;
+  --sun: #c8102e;
+  --sun-2: #9e0b23;
+  --cream: #f6f3ee;
+  --paper: #ffffff;
+  --line: #e3ddd3;
+  --ink: #111111;
+  --muted: #3d3d3d;
+  --red: #c8102e;
+  --teal: #9e0b23;
+  --teal-2: #f6f3ee;
+  --radius: 10px;
+  --shadow: 0 10px 28px rgba(17, 17, 17, 0.08);
+  --font-display: "Anton", "Oswald", "Arial Narrow", Impact, sans-serif;
+  --font-body: "Barlow", "Segoe UI", sans-serif;
+  --font-serif: "Barlow", "Segoe UI", sans-serif;
+}
+
+body { background: var(--rg-white); color: var(--rg-black); }
+
+h1, h2, h3, .brand strong, .btn, .nav-toggle, .amount, .when, .role {
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+h1, h2, h3 { color: var(--rg-black); }
+h2, h3, .fact strong, .brand strong, .btn, .nav-toggle { font-family: "Oswald", "Arial Narrow", Impact, sans-serif; font-weight: 700; }
+h1 { font-family: var(--font-display); }
+
+a { color: var(--rg-red-dark); }
+a:hover { color: var(--rg-black); }
+
+.lede { font-family: var(--font-body); font-weight: 400; }
+.review p { font-family: var(--font-body); }
+
+.eyebrow {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-weight: 600;
+  color: var(--rg-red);
+}
+.eyebrow::before { content: "\2605"; margin-right: 0.45em; font-size: 0.9em; }
+
+.skip { background: var(--rg-red); color: white; }
+
+/* Header: white with a red rule */
+.site-header {
+  background: var(--rg-white);
+  color: var(--rg-black);
+  border-bottom: 4px solid var(--rg-red);
+  box-shadow: 0 2px 0 var(--rg-black);
+}
+.brand { color: var(--rg-black); }
+.brand strong { color: var(--rg-black); }
+.brand small { color: var(--rg-red); font-family: "Oswald", sans-serif; font-weight: 600; }
+.brand-badge { width: 58px; height: 58px; flex: 0 0 auto; }
+.nav-toggle { color: var(--rg-black); border-color: var(--rg-black); }
+.mobile-panel { background: var(--rg-white); border-top: 1px solid var(--rg-line); }
+.mobile-panel a { color: var(--rg-black); border-bottom-color: var(--rg-line); font-family: "Oswald", sans-serif; font-weight: 600; }
+.mobile-panel a[aria-current="page"] { color: var(--rg-red); }
+.panel-social .social-link { color: var(--rg-black); }
+
+/* Buttons */
+.btn { letter-spacing: 0.08em; border-radius: 6px; }
+.btn-sun { background: var(--rg-red); color: white; box-shadow: 0 6px 18px rgba(200, 16, 46, 0.25); }
+.btn-sun:hover { background: var(--rg-black); color: white; }
+.btn-navy { background: var(--rg-black); color: white; }
+.btn-navy:hover { background: var(--rg-red); color: white; }
+.btn-outline { color: var(--rg-black); border-color: var(--rg-black); background: transparent; }
+.btn-outline:hover { color: var(--rg-red); border-color: var(--rg-red); }
+.btn-red { background: var(--rg-red); color: white; }
+
+/* Hero: off-white, black headline, red accent */
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(200, 16, 46, 0.07), transparent 40%),
+    var(--rg-off);
+  color: var(--rg-black);
+  padding: 2rem 0 2.5rem;
+  border-bottom: 1px solid var(--rg-line);
+}
+.hero h1 { color: var(--rg-black); }
+.hero .motto-fear {
+  color: var(--rg-red);
+  font-family: var(--font-display);
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 1em;
+}
+.hero .lede { color: #2a2a2a; }
+.hero-badge { text-align: center; margin: 0; }
+.hero-photo.hero-badge img {
+  width: min(100%, 420px);
+  margin-inline: auto;
+  border: 0;
+  border-radius: 50%;
+  max-height: none;
+  object-fit: contain;
+  filter: drop-shadow(0 14px 26px rgba(17, 17, 17, 0.18));
+}
+.hero-photo img { border-color: var(--rg-red); }
+.hero-photo figcaption { color: var(--muted); }
+
+/* Sections that used to be dark bands become light with red rules */
+.band-navy {
+  background: var(--rg-off);
+  color: var(--rg-black);
+  border-top: 4px solid var(--rg-red);
+  border-bottom: 1px solid var(--rg-line);
+}
+.band-navy a { color: var(--rg-red-dark); }
+.band-charcoal {
+  background: var(--rg-white);
+  color: var(--rg-black);
+  border-top: 1px solid var(--rg-line);
+  border-bottom: 1px solid var(--rg-line);
+}
+
+.fact { border-top: 4px solid var(--rg-red); }
+.fact strong { color: var(--rg-black); }
+.card { border-top: 3px solid var(--rg-black); }
+.program-card:hover { border-color: var(--rg-red); }
+.price-link strong, .amount { color: var(--rg-red); }
+.stars { color: var(--rg-red); }
+
+.coming-soon, .needs-detail { border-left-color: var(--rg-red); }
+.needs-detail span { background: var(--rg-red); color: white; }
+
+.tabs button { border-color: var(--rg-black); color: var(--rg-black); font-family: "Oswald", sans-serif; font-weight: 600; }
+.tabs button[aria-selected="true"] { background: var(--rg-red); border-color: var(--rg-red); color: white; }
+.event-card .when, .price-note { color: var(--rg-red-dark); }
+
+.pass-sheet { border-color: var(--rg-red); }
+input, textarea, select { border-color: #b9b2a6; }
+input:focus, textarea:focus, select:focus { border-color: var(--rg-red); }
+
+/* Trainer initials placeholder */
+.person-initials {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  max-width: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 50%;
+  background: var(--rg-off);
+  border: 4px solid var(--rg-black);
+  outline: 3px solid var(--rg-red);
+  outline-offset: -12px;
+  color: var(--rg-black);
+  font-family: var(--font-display);
+  font-size: 3.6rem;
+  letter-spacing: 0.04em;
+}
+.person-initials .star { color: var(--rg-red); font-size: 1.3rem; }
+.person { grid-template-columns: 1fr; }
+.photo-missing { background: var(--rg-off); color: var(--rg-red); }
+
+.gallery figure:first-child img { background: var(--rg-off); object-fit: contain; padding: 1rem; }
+dialog::backdrop { background: rgba(17, 17, 17, 0.8); }
+
+.dash-nav a { border-color: var(--rg-black); font-family: "Oswald", sans-serif; font-weight: 600; }
+.row-actions button { border-color: var(--rg-black); }
+
+:focus-visible { outline-color: var(--rg-red); }
+
+/* Footer: black band with red rule (accent, not a dark page theme) */
+.site-footer {
+  background: var(--rg-black);
+  color: white;
+  border-top: 5px solid var(--rg-red);
+}
+.site-footer h2 { color: white; }
+.site-footer a { color: #ff6b7f; }
+.site-footer a:hover { color: white; }
+.footer-end { color: #d8d8d8; }
+
+@media (min-width: 760px) {
+  .person { grid-template-columns: 220px 1fr; align-items: start; }
+}
+@media (min-width: 980px) {
+  .desk-nav > a, .more summary { color: var(--rg-black); font-family: "Oswald", sans-serif; font-weight: 600; }
+  .desk-nav > a:hover, .more summary:hover { color: var(--rg-red); }
+  .desk-nav a[aria-current="page"] { color: var(--rg-red); }
+  .more-panel { background: var(--rg-white); border: 2px solid var(--rg-black); border-top: 4px solid var(--rg-red); }
+  .more-panel a { color: var(--rg-black); font-family: "Oswald", sans-serif; font-weight: 600; }
+  .more-panel a:hover { color: var(--rg-red); }
+  .header-social .social-link { color: var(--rg-black); }
+}
+@media (max-width: 759px) {
+  .brand-badge { width: 46px; height: 46px; }
+  .person-initials { max-width: 160px; font-size: 2.8rem; }
+}

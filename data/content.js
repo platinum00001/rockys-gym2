@@ -151,8 +151,8 @@ window.ROCKYS_CONTENT = {
       id: "rocky",
       name: "Paul \"Rocky\" Rodriques",
       role: "Owner and head coach",
-      photo: "images/rocky-portrait.jpg",
-      photoAlt: "Paul Rocky Rodriques in a black Rocky's Gym shirt, leaning on a bar in the weight room.",
+      photo: "",
+      photoAlt: "",
       facts: [
         "Pro boxer, personal trainer, SAG actor, and real-estate agent.",
         "Retired after 25 years at the Steamship Authority.",
@@ -251,18 +251,11 @@ window.ROCKYS_CONTENT = {
 
   gallery: [
     {
-      src: "images/rockys-logo.jpg",
-      width: 1200,
-      height: 1256,
-      alt: "Rocky's Gym & Fitness logo",
+      src: "images/rockys-badge.png",
+      width: 512,
+      height: 512,
+      alt: "Rocky's Gym round badge logo in red, black, and off-white",
       caption: "Rocky's Gym & Fitness."
-    },
-    {
-      src: "images/gym-floor.jpg",
-      width: 1495,
-      height: 640,
-      alt: "Wide view of the gym floor with cable machines, benches, plates, and flags along the far wall.",
-      caption: "The main floor: free weights, machines, and cardio."
     },
     {
       src: "images/storefront-awning.jpg",
@@ -277,13 +270,6 @@ window.ROCKYS_CONTENT = {
       height: 1296,
       alt: "Squat racks and plates in the weight room, with a Boxing Club banner on the back wall.",
       caption: "Racks, plates, and the boxing club banner."
-    },
-    {
-      src: "images/rocky-portrait.jpg",
-      width: 1872,
-      height: 1248,
-      alt: "Paul Rocky Rodriques smiling in a Rocky's Gym shirt, hands on a bar in the gym.",
-      caption: "Paul \"Rocky\" Rodriques."
     },
     {
       src: "images/dumbbells.jpg",

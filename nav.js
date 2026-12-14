@@ -39,6 +39,7 @@
     header.innerHTML =
       '<div class="wrap header-bar">' +
         '<a class="brand" href="' + site().pageUrl("index.html") + '">' +
+          '<img class="brand-badge" src="' + site().pageUrl("images/rockys-badge.png") + '" width="512" height="512" alt="">' +
           '<span><strong>Rocky\'s</strong><small>Gym &amp; Fitness</small></span>' +
         "</a>" +
         '<nav class="desk-nav" aria-label="Primary">' +

@@ -1,11 +1,12 @@
-var CACHE = "rockys-shell-v2";
+var CACHE = "rockys2-shell-v1";
 var SHELL = [
   "./",
   "./index.html",
   "./account.html",
   "./styles.css",
   "./manifest.webmanifest",
-  "./favicon.svg"
+  "./images/favicon-32.png",
+  "./images/rockys-badge.png"
 ];
 
 self.addEventListener("install", function (event) {
@@ -17,7 +18,10 @@ self.addEventListener("install", function (event) {
 
 self.addEventListener("activate", function (event) {
   event.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (key) { return key !== CACHE; }).map(function (key) {
+    return Promise.all(keys.filter(function (key) {
+        /* Only clean up v2 caches. v1 (rockys-shell-*) shares this origin. */
+        return key.indexOf("rockys2-") === 0 && key !== CACHE;
+      }).map(function (key) {
       return caches.delete(key);
     }));
   }));

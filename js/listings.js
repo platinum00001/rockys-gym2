@@ -26,9 +26,13 @@
     var root = mount("trainer-root");
     if (!root) return;
     root.innerHTML = (site().content().trainers || []).map(function (person) {
-      var photo = person.photo
-        ? '<img src="' + site().pageUrl(person.photo) + '" alt="' + esc(person.photoAlt) + '" width="640" height="800">'
-        : "";
+      /* v2: no photos of people. Trainer cards show initials in a badge instead. */
+      var initials = String(person.name || "").replace(/"[^"]*"/g, " ").split(/\s+/)
+        .filter(function (part) { return /^[A-Za-z]/.test(part); })
+        .map(function (part) { return part.charAt(0).toUpperCase(); });
+      initials = initials.length > 1 ? initials[0] + initials[initials.length - 1] : (initials[0] || "R");
+      var photo = '<div class="person-initials" aria-hidden="true"><span class="star">&#9733;</span>' +
+        esc(initials) + '<span class="star">&#9733;</span></div>';
       var facts = (person.facts || []).map(function (fact) {
         return "<li>" + esc(fact) + "</li>";
       }).join("");
