@@ -7,7 +7,6 @@ window.ROCKYS_CONTENT = {
     name: "Rocky's Gym & Fitness",
     boxingName: "Rocky's Boxing Club",
     motto: "Respect All, Fear None",
-    owner: "Paul \"Rocky\" Rodriques",
     street: "610 East Falmouth Highway",
     streetLine: "610 East Falmouth Highway (Route 28)",
     city: "East Falmouth",
@@ -130,7 +129,7 @@ window.ROCKYS_CONTENT = {
       days: ["Mon", "Wed", "Fri"],
       time: "",
       timeNote: "",
-      summary: "Youth and adult boxing, private lessons, and strength and conditioning in the second-floor studio. Rocky and Brian McCutcheon coach. Call or stop by for the start time.",
+      summary: "Youth and adult boxing, private lessons, and strength and conditioning in the second-floor studio. Brian McCutcheon coaches. Call or stop by for the start time.",
       confirmed: false
     },
     {
@@ -147,21 +146,6 @@ window.ROCKYS_CONTENT = {
   classNotes: [],
 
   trainers: [
-    {
-      id: "rocky",
-      name: "Paul \"Rocky\" Rodriques",
-      role: "Owner and head coach",
-      photo: "",
-      photoAlt: "",
-      facts: [
-        "Pro boxer, personal trainer, SAG actor, and real-estate agent.",
-        "Retired after 25 years at the Steamship Authority.",
-        "25-plus years sober as of 2023.",
-        "Owns the building. The gym opened in 2006.",
-        "His father was the first Cape Verdean police chief in Massachusetts."
-      ],
-      bio: ""
-    },
     {
       id: "brian",
       name: "Brian McCutcheon",
@@ -315,7 +299,7 @@ window.ROCKYS_CONTENT = {
     },
     {
       q: "Do you help people in recovery?",
-      a: "The discounted monthly rate is $28 for people in recovery, along with seniors, military, the medical field, and students. Rocky keeps the doors open on holidays for people in recovery and sober houses, and the gym has a long history with Gosnold groups."
+      a: "The discounted monthly rate is $28 for people in recovery, along with seniors, military, the medical field, and students. The gym stays open on holidays for people in recovery and sober houses, and the gym has a long history with Gosnold groups."
     },
     {
       q: "Can I rent a U-Haul here?",
@@ -358,11 +342,6 @@ window.ROCKYS_CONTENT = {
       title: "Cape Cod Times on Thomas \"Huck\" Huckemeyer",
       href: "https://eu.capecodtimes.com/story/sports/2023/07/20/thomas-huckemeyer-falmouth-wins-first-two-amateur-fights-43/70421620007/",
       detail: "July 20, 2023"
-    },
-    {
-      title: "Amplify POC Cape Cod entrepreneur spotlight",
-      href: "https://www.amplifypoccapecod.com/news/rockys-gym-entrepreneur-spotlight",
-      detail: "March 13, 2023"
     },
     {
       title: "Stephanie in the Morning — Huck on boxing",
