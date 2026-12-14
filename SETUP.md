@@ -134,7 +134,7 @@ The site is meant to be served from the `main` branch, root folder.
 1. On GitHub: Settings → Pages → Build and deployment → Deploy from branch.
 2. Branch: `main`. Folder: `/ (root)`.
 3. `.nojekyll` is already in the root so Pages will not drop files that start with an underscore.
-4. The default URL for this repository is `https://platinum00001.github.io/rockys-gym/`.
+4. The default URL for this repository is `https://platinum00001.github.io/rockys-gym2/`.
 5. If you attach a custom domain, change `siteUrl` in `config.js`, the canonical links in each HTML file, and `sitemap.xml`. Then set the Square redirect to that domain.
 
 Links in the HTML are relative, so the site also works in a project subpath.
@@ -210,10 +210,10 @@ supabase functions deploy rockys-square-webhook --no-verify-jwt
 In the Supabase dashboard for the shared james-sites project (`oiousqgzqcjanikglkxl`):
 
 1. Authentication → URL configuration.
-2. Site URL: `https://platinum00001.github.io/rockys-gym/`
+2. Site URL: `https://platinum00001.github.io/rockys-gym2/`
 3. Add these redirect URLs:
-   - `https://platinum00001.github.io/rockys-gym/`
-   - `https://platinum00001.github.io/rockys-gym/account.html`
+   - `https://platinum00001.github.io/rockys-gym2/`
+   - `https://platinum00001.github.io/rockys-gym2/account.html`
    - `http://127.0.0.1:8765/account.html` (local testing)
 
 ### Google
@@ -229,14 +229,14 @@ In the Supabase dashboard for the shared james-sites project (`oiousqgzqcjanikgl
 1. developers.facebook.com → Create App → Consumer, or use an existing app.
 2. Add the Facebook Login product.
 3. Facebook Login → Settings → Valid OAuth Redirect URIs: `https://oiousqgzqcjanikglkxl.supabase.co/auth/v1/callback`
-4. Settings → Basic: App Domains `platinum00001.github.io`. Site URL `https://platinum00001.github.io/rockys-gym/`
+4. Settings → Basic: App Domains `platinum00001.github.io`. Site URL `https://platinum00001.github.io/rockys-gym2/`
 5. Copy the App ID and App Secret into Supabase → Authentication → Sign In / Providers → Facebook, and enable it.
 6. The app must be Live (or the tester Facebook accounts must be listed) before visitors can use the button.
 
 ### Email magic link
 
 1. Supabase → Authentication → Sign In / Providers → Email → enable Email.
-2. Confirm the email template's link uses the Site URL above. The site sends people back to `https://platinum00001.github.io/rockys-gym/account.html`.
+2. Confirm the email template's link uses the Site URL above. The site sends people back to `https://platinum00001.github.io/rockys-gym2/account.html`.
 
 Until those providers are enabled, the buttons are on the page and show the error Supabase returns. They do not block the rest of the site.
 

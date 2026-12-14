@@ -6,7 +6,7 @@
 window.ROCKYS_CONFIG = {
   /* Public site origin, no trailing slash.
      PLACEHOLDER if you use a custom domain instead of GitHub Pages. */
-  siteUrl: "https://platinum00001.github.io/rockys-gym",
+  siteUrl: "https://platinum00001.github.io/rockys-gym2",
 
   /* Shared james-sites Supabase project. Gym objects are prefixed rockys_. */
   supabaseUrl: "https://oiousqgzqcjanikglkxl.supabase.co",
