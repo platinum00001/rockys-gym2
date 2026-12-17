@@ -775,3 +775,19 @@ dialog::backdrop { background: rgba(17, 17, 17, 0.8); }
   .brand-badge { width: 46px; height: 46px; }
   .person-initials { max-width: 160px; font-size: 2.8rem; }
 }
+
+/* "Photo of Rocky coming soon" slots (swap for a real photo when one is approved) */
+.rocky-photo-soon { margin: 0 0 1.5rem; max-width: 260px; }
+.photo-soon-frame {
+  aspect-ratio: 1 / 1;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.4rem;
+  border-radius: 50%;
+  background: var(--rg-off);
+  border: 4px solid var(--rg-black);
+  outline: 3px solid var(--rg-red); outline-offset: -12px;
+  color: var(--rg-black); text-align: center;
+  font-family: "Oswald", "Arial Narrow", sans-serif; font-weight: 700; font-size: 1.15rem;
+  text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.2;
+}
+.photo-soon-frame .star { color: var(--rg-red); font-size: 1.1rem; }
+.rocky-photo-soon figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.95rem; text-align: center; }

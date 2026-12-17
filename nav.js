@@ -15,7 +15,7 @@
     { id: "reviews", href: "reviews.html", label: "Reviews" },
     { id: "about", href: "about.html", label: "About" },
     { id: "faq", href: "faq.html", label: "FAQ" },
-    { id: "guest", href: "guest-pass.html", label: "Guest pass" },
+    { id: "guest", href: "guest-pass.html", label: "Day pass info" },
     { id: "waiver", href: "waiver.html", label: "Waiver" },
     { id: "contact", href: "contact.html", label: "Contact" },
     { id: "account", href: "account.html", label: "My Rocky's" },
@@ -40,7 +40,7 @@
       '<div class="wrap header-bar">' +
         '<a class="brand" href="' + site().pageUrl("index.html") + '">' +
           '<img class="brand-badge" src="' + site().pageUrl("images/rockys-badge.png") + '" width="512" height="512" alt="">' +
-          '<span><strong>Rocky\'s</strong><small>Gym &amp; Fitness</small></span>' +
+          '<span><strong>Rocky\'s Gym 2</strong><small>East Falmouth</small></span>' +
         "</a>" +
         '<nav class="desk-nav" aria-label="Primary">' +
           PRIMARY.map(function (item) { return link(item, current); }).join("") +
@@ -161,7 +161,7 @@
           "</a></p>" +
         "</section>" +
       "</div>" +
-      '<div class="wrap footer-end"><p>© ' + new Date().getFullYear() + " Rocky's Gym &amp; Fitness. Respect All, Fear None.</p></div>";
+      '<div class="wrap footer-end"><p>© ' + new Date().getFullYear() + " Rocky's Gym 2. Respect All, Fear None.</p></div>";
     if (window.RockysForms) window.RockysForms.bindAll(footer);
   }
 

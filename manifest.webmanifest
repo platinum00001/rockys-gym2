@@ -1,7 +1,7 @@
 {
-  "name": "Rocky's Gym & Fitness",
-  "short_name": "Rocky's",
-  "description": "Schedule, passes, and training log for Rocky's Gym in East Falmouth.",
+  "name": "Rocky's Gym 2",
+  "short_name": "Rocky's 2",
+  "description": "Schedule, passes, and training log for Rocky's Gym 2 in East Falmouth.",
   "start_url": "./account.html",
   "scope": "./",
   "display": "standalone",

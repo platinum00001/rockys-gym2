@@ -92,7 +92,7 @@
       }
       var past = window.RockysEvents.isPast(event, new Date());
       var zone = (site().content().hours || {}).timezone;
-      document.title = event.title + " · Rocky's Gym & Fitness";
+      document.title = event.title + " · Rocky's Gym 2";
       var cover = event.image_url
         ? '<img class="event-hero" src="' + esc(event.image_url) + '" alt="">'
         : "";
